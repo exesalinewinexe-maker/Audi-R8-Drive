@@ -1,7 +1,7 @@
 # Audi-R8-Drive
-A fast-paced R8-inspired racing game featuring highway traffic, nitro boosts, and responsive controls. Built with HTML, CSS, and JavaScript for PC and mobile browsers. # 🏎️ R8 Street Legends
+A fast-paced R8-inspired racing game featuring highway traffic, nitro boosts, and responsive controls. Built with HTML, CSS, and JavaScript for PC and mobile browsers. # 🏎️ Audi R8 Drive
 
-Welcome to R8 Street Legends, a fast-paced racing game featuring an R8-inspired supercar, high-speed highway racing, nitro boosts, and challenging traffic!
+Welcome to Audi R8 Drive, a fast-paced racing game featuring an R8-inspired supercar, high-speed highway racing, nitro boosts, and challenging traffic!
 
 Built using HTML, CSS, and JavaScript, R8 Street Legends delivers an exciting arcade racing experience directly in your web browser.
 
@@ -82,7 +82,7 @@ Gamepad support depends on browser compatibility.
 
 ## 📂 Project Structure
 
-R8-Street-Legends/
+Audi-R8-Drive/
 - index.html
 - README.md
 
@@ -116,13 +116,13 @@ R8 Street Legends is currently under development. New features, improvements, an
 
 ## ⭐ Support the Project
 
-If you enjoy R8 Street Legends, consider starring this repository on GitHub!
+If you enjoy Audi R8 Drive, consider starring this repository on GitHub!
 
 Stay tuned for more racing action!
 
 ---
 
-🏎️ R8 STREET LEGENDS
+🏎️ AUDI R8 DRIVE
 
 Drive Fast. Race Hard. Become a Legend! 🏁
 
